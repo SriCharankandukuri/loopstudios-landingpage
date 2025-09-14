@@ -1,0 +1,158 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-banner {
+    background-image: url('images/desktop/image-hero.jpg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 100vh; 
+    width: 100vw;
+    gap: 50px;
+}
+.full{
+    width: 70%;
+    margin: 0 auto
+}
+.row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding-top:50px ;
+}
+.m-logo{
+    height:30px;
+}
+.row-right{
+    font-size: larger;
+    color: white;
+    display: flex;
+    gap: 20px;
+}
+.quote{
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    padding: 30px;
+    color: white;
+    border: 1px solid white;
+    height: 300px;
+    width: 50%;
+    
+}
+.overlay{
+    width: 70%;
+    margin: 0 auto;
+    display: flex;
+    margin-bottom: 100px;
+
+}
+.card1{
+    margin-top: 50px;
+}
+.card1-img{
+    width: 45vw;
+}
+.card2{
+    display: flex;
+    padding-top: 50px;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    background-color:white;
+    transform: translate(-35%,45%);
+    overflow-wrap: normal;
+    max-height: 500px;
+    padding-left: 50px;
+    padding-right: 50px;
+    
+}
+.c2-h{
+    font-size: xx-large;
+    text-align: left;
+}
+.c2-p{
+    color: gray;
+    text-align: justify;
+}
+.box{
+    width: 70%;
+    margin: 0 auto;
+}
+.row-p{
+    border: 1px solid black;
+    padding: 8px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.cards{
+    width: auto;
+    margin-top: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+.cards-1{
+    position: relative;
+    width: auto;
+}
+.des{
+    color:#d8c8c8;
+    font-size: x-large;
+    position: relative;
+    bottom: 90px;
+    left: 40px;
+}
+.footer{
+    margin-top: 50px;
+    width: 100%;
+    height: 150px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+}
+.footer-div{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.footer-r1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    height: 18px;
+}
+.social-links{
+    height: 18px;
+}
+.social-link{
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+}
+.options{
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+    
+}
+.footer-r2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
